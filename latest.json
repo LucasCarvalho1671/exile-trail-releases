@@ -1,0 +1,11 @@
+{
+  "version": "0.1.1",
+  "notes": "Exile Trail 0.1.1",
+  "pub_date": "2026-12-01T00:48:54.366Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMFZQUXVaMEN1ZGw0WFdhTys4SU9RQjkyUXVoSk9MWXFqOWZPTVFwNmowcUNsQUIzS3M3WTAyOUhtcm5qNlkrT1E2Y0g4RzFlT3d3eWtaUDZtRDJ6U2sxZTdFYUNURXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2MTM0CWZpbGU6RXhpbGUgVHJhaWxfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCnZlRWRPZEJrRTBWdlJKUnpXbFo4d1lPbEdsQ0VXUVNCU3dnQUVPSDJEZkRDZkFadG0vaUxNWGIvaSttV29CV3ROczdxL2QrR0k2YXFTVitaNWhCY0RBPT0K",
+      "url": "https://github.com/LucasCarvalho1671/exile-trail-releases/releases/download/v0.1.1/ExileTrail_0.1.1_x64-setup.exe"
+    }
+  }
+}
